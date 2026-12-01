@@ -1,31 +1,35 @@
-# Portfolio
+# Portfolio — Benjamín Morales Pizarro
 
-AI Engineer portfolio built with Next.js (App Router), TypeScript, and CSS.
+Personal portfolio of a Full Stack Developer building AI agents, built with Next.js (App Router), TypeScript and CSS.
 
 ## Features
 
-- **Bilingual Support**: Instant toggle between English and Spanish.
-- **Responsive Layout**: Minimalist interface with dedicated mobile navigation drawer.
-- **Accessibility**: Native semantic dialogs, accessible keyboard trapping, and zero layout shift.
-- **Technical Rigor**: Fully verified with strict TypeScript types, ESLint, automated security tests, and HTTP headers verification.
+- **Bilingual content**: instant English / Spanish toggle for all content, not only labels.
+- **Content in JSON**: everything visitors read lives in `src/data/portfolio.json` and `src/data/translations.json`, validated with Zod.
+- **Case studies**: a static page per project at `/projects/[slug]`.
+- **Machine-readable**: `/portfolio.md`, `/llms.txt`, JSON-LD, sitemap and Open Graph image.
+- **Accessibility and security**: semantic dialogs, keyboard trapping in the mobile menu, strict security headers and automated checks.
 
-## Getting Started
+## Editing content
 
-### Installation
+Edit `src/data/portfolio.json`. Every text has an English and a Spanish version:
+
+```json
+"role": { "en": "Full Stack Developer · AI Agents", "es": "Full Stack Developer · Agentes de IA" }
+```
+
+Run `npm run content:check` to see which fields are still missing.
+
+## Getting started
 
 ```bash
 npm install
-```
-
-### Development
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-### Build & Verification
+## Build and verification
 
 ```bash
 npm run build

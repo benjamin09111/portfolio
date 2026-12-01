@@ -1,4 +1,9 @@
-type Metric = { value: string; label: string; context: string; source: string };
+type Metric = {
+  value: string;
+  label: string;
+  context: string;
+  source?: string;
+};
 
 export function MetricList({
   metrics,
@@ -16,7 +21,13 @@ export function MetricList({
           <dd>
             <span className="metric-value">{metric.value}</span>
             <p>
-              {metric.context} <a href={metric.source}>{sourceLabel} ↗</a>
+              {metric.context}
+              {metric.source && (
+                <>
+                  {" "}
+                  <a href={metric.source}>{sourceLabel} ↗</a>
+                </>
+              )}
             </p>
           </dd>
         </div>

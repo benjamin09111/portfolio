@@ -6,16 +6,16 @@
     "experience": "Experience",
     "contact": "Contact",
     "download": "Download CV",
-    "results": "Measured results",
+    "results": "Highlights",
     "selectedProjects": "Selected projects",
-    "focus": "Evals / Agents / Multimodal",
+    "focus": "AI agents / SaaS / Research",
     "skills": "Skills & focus",
     "writing": "Writing",
-    "contactLogistics": "Contact & logistics",
+    "contactLogistics": "Let's build something together",
     "plainText": "Plain text / Markdown",
     "demo": "Live demo",
     "repository": "Repository",
-    "writeup": "Read write-up",
+    "writeup": "Read case study",
     "source": "Source",
     "language": "Language",
     "actions": {
@@ -25,28 +25,36 @@
       "pending": "Profile not configured yet",
       "close": "Close modal"
     },
-    "about": {
-      "title": "About me",
-      "introduction": "A personal introduction will go here: who I am, what motivates me, and what I want to contribute as an AI Engineer.",
-      "sections": [
-        {
-          "title": "My journey",
-          "text": "Here I will share how my interest in technology began and the key steps in my education and experience."
-        },
-        {
-          "title": "How I work",
-          "text": "Here I will describe how I solve problems, collaborate with teams, and turn ideas into projects."
-        },
-        {
-          "title": "Beyond code",
-          "text": "Here I will share my interests, activities, and what I enjoy learning outside work."
-        }
-      ]
-    },
     "menuOpen": "Menu",
     "menuClose": "Close",
     "inDevelopment": "In development",
-    "activeProject": "Active"
+    "activeProject": "Active",
+    "categories": {
+      "agent": "AI agents",
+      "saas": "SaaS",
+      "research": "Research"
+    },
+    "caseStudy": {
+      "back": "All projects",
+      "eyebrow": "Case study",
+      "highlights": "Highlights",
+      "contact": "Contact",
+      "markdown": "Read as Markdown",
+      "sections": {
+        "context": "Problem & context",
+        "approach": "What I built",
+        "evaluation": "Results & validation",
+        "failures": "What did not work",
+        "tradeoffs": "Decisions & trade-offs",
+        "limitations": "Limitations & next steps"
+      }
+    },
+    "education": "Education",
+    "certifications": "Certifications",
+    "educationAside": "Degree / Exchange / Certificates",
+    "copyEmail": "Copy email",
+    "copiedEmail": "Copied ✓",
+    "copyFailed": "Copy unavailable"
   },
   "es": {
     "navigation": "Navegación principal",
@@ -55,16 +63,16 @@
     "experience": "Experiencia",
     "contact": "Contacto",
     "download": "Descargar CV",
-    "results": "Resultados medidos",
+    "results": "Hitos",
     "selectedProjects": "Proyectos destacados",
-    "focus": "Evaluaciones / Agentes / Multimodal",
+    "focus": "Agentes de IA / SaaS / Investigación",
     "skills": "Habilidades y enfoque",
     "writing": "Publicaciones",
-    "contactLogistics": "Contacto y disponibilidad",
+    "contactLogistics": "Construyamos algo juntos",
     "plainText": "Texto plano / Markdown",
     "demo": "Demo en vivo",
     "repository": "Repositorio",
-    "writeup": "Leer detalles",
+    "writeup": "Ver caso de estudio",
     "source": "Fuente",
     "language": "Idioma",
     "actions": {
@@ -74,16 +82,35 @@
       "pending": "Perfil pendiente de configurar",
       "close": "Cerrar modal"
     },
-    "role": "Ingeniero de IA",
-    "skillCategories": {
-      "LLM & agents": "LLM y agentes",
-      "ML": "Aprendizaje automático",
-      "Backend & infra": "Backend e infraestructura",
-      "Evals & observability": "Evaluaciones y observabilidad"
-    },
     "menuOpen": "Menú",
     "menuClose": "Cerrar",
     "inDevelopment": "En desarrollo",
-    "activeProject": "Activo"
+    "activeProject": "Activo",
+    "categories": {
+      "agent": "Agentes de IA",
+      "saas": "SaaS",
+      "research": "Investigación"
+    },
+    "caseStudy": {
+      "back": "Todos los proyectos",
+      "eyebrow": "Caso de estudio",
+      "highlights": "Hitos",
+      "contact": "Contactar a",
+      "markdown": "Leer en Markdown",
+      "sections": {
+        "context": "Problema y contexto",
+        "approach": "Qué construí",
+        "evaluation": "Resultados y validación",
+        "failures": "Qué no funcionó",
+        "tradeoffs": "Decisiones y trade-offs",
+        "limitations": "Limitaciones y próximos pasos"
+      }
+    },
+    "education": "Formación",
+    "certifications": "Certificaciones",
+    "educationAside": "Carrera / Intercambio / Certificados",
+    "copyEmail": "Copiar email",
+    "copiedEmail": "Copiado ✓",
+    "copyFailed": "No se pudo copiar"
   }
 }

@@ -1,14 +1,21 @@
 "use client";
 import { useRef } from "react";
 import type { PublicHome } from "@/lib/public-home";
+import type { Language } from "@/lib/types";
 import { PortfolioNavbar } from "@/components/portfolio-navbar";
 import { usePortfolioLanguage } from "@/hooks/use-portfolio-language";
 import { MetricList } from "@/components/metric-list";
+import { CopyEmail } from "@/components/copy-email";
 import { IntroActions, AboutDialog } from "@/components/intro-actions";
 import translations from "@/data/translations.json";
 
-export function PortfolioHome({ p }: { p: PublicHome }) {
+export function PortfolioHome({
+  content,
+}: {
+  content: Record<Language, PublicHome>;
+}) {
   const { language, changeLanguage } = usePortfolioLanguage();
+  const p = content[language];
   const aboutDialogRef = useRef<HTMLDialogElement>(null);
   const handleOpenAbout = () => {
     aboutDialogRef.current?.showModal();
@@ -19,6 +26,11 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
     ...(p.email ? [{ label: p.email, href: `mailto:${p.email}` }] : []),
   ];
   const t = translations[language];
+  const initials = p.name
+    .split(" ")
+    .slice(0, 2)
+    .map((word) => word[0])
+    .join("");
   return (
     <main id="main" className="portfolio">
       <PortfolioNavbar
@@ -32,10 +44,14 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
       />
       <header className="intro">
         <div className="intro-heading">
-          <h1>
-            {p.name}{" "}
-            <span>{language === "es" ? translations.es.role : p.role}</span>
-          </h1>
+          <div className="intro-identity">
+            <span className="avatar" aria-hidden="true">
+              {initials}
+            </span>
+            <h1>
+              {p.name} <span>{p.role}</span>
+            </h1>
+          </div>
           <IntroActions
             className="header-actions"
             linkedin={p.linkedin}
@@ -78,7 +94,7 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
           <article className="project" key={project.slug}>
             <div className="project-header">
               <p className="eyebrow">
-                0{i + 1} / {project.category}
+                0{i + 1} / {t.categories[project.category]}
               </p>
               {project.active && (
                 <span className="project-status">
@@ -94,8 +110,8 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
             <p className="stack">Stack: {project.stack.join(" · ")}</p>
             <MetricList metrics={project.metrics} sourceLabel={t.source} />
             <div className="project-links">
-              <a href={project.demo}>{t.demo} ↗</a>
-              <a href={project.repo}>{t.repository} ↗</a>
+              {project.demo && <a href={project.demo}>{t.demo} ↗</a>}
+              {project.repo && <a href={project.repo}>{t.repository} ↗</a>}
               <a href={`/projects/${project.slug}`}>{t.writeup} →</a>
             </div>
           </article>
@@ -109,13 +125,7 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
         <dl className="skills">
           {p.skills.map((skill) => (
             <div key={skill.category}>
-              <dt>
-                {language === "es"
-                  ? (translations.es.skillCategories[
-                      skill.category as keyof typeof translations.es.skillCategories
-                    ] ?? skill.category)
-                  : skill.category}
-              </dt>
+              <dt>{skill.category}</dt>
               <dd>{skill.description}</dd>
             </div>
           ))}
@@ -144,6 +154,44 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
           </article>
         ))}
       </section>
+      <section
+        id="education"
+        className="section"
+        aria-labelledby="education-heading"
+      >
+        <div className="section-title">
+          <span className="index">04</span>
+          <h2 id="education-heading">{t.education}</h2>
+          <span className="section-aside">{t.educationAside}</span>
+        </div>
+        {p.education.map((item) => (
+          <article
+            className="experience"
+            key={`${item.institution}-${item.period}`}
+          >
+            <p className="eyebrow">{item.period}</p>
+            <h3>
+              {item.title} · {item.institution}
+            </h3>
+            {item.details && <p>{item.details}</p>}
+          </article>
+        ))}
+        {p.certifications.length > 0 && (
+          <>
+            <h3 className="subsection-title">{t.certifications}</h3>
+            <dl className="skills">
+              {p.certifications.map((group) => (
+                <div key={group.issuer}>
+                  <dt>
+                    {group.issuer} <span className="muted">· {group.year}</span>
+                  </dt>
+                  <dd>{group.items.join(" · ")}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        )}
+      </section>
       {p.notes.length > 0 && (
         <section className="section" aria-labelledby="writing-heading">
           <div className="section-title">
@@ -165,16 +213,50 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
         aria-labelledby="contact-heading"
       >
         <h2 id="contact-heading">{t.contactLogistics}</h2>
+        <p className="contact-cta">{p.contactCta}</p>
         {p.email && (
-          <a className="email" href={`mailto:${p.email}`}>
-            {p.email}
-          </a>
+          <div className="contact-email">
+            <a className="email" href={`mailto:${p.email}`}>
+              {p.email}
+            </a>
+            <CopyEmail
+              email={p.email}
+              labels={{
+                copy: t.copyEmail,
+                copied: t.copiedEmail,
+                failed: t.copyFailed,
+              }}
+            />
+          </div>
         )}
-        {p.logistics.length > 0 && <p>{p.logistics.join(" · ")}</p>}
+        <div className="profile-links">
+          {p.linkedin && (
+            <a href={p.linkedin} target="_blank" rel="noopener noreferrer">
+              LinkedIn<span aria-hidden="true"> ↗</span>
+            </a>
+          )}
+          {p.github && (
+            <a href={p.github} target="_blank" rel="noopener noreferrer">
+              GitHub<span aria-hidden="true"> ↗</span>
+            </a>
+          )}
+          {p.phone && (
+            <a href={`tel:${p.phone.replaceAll(" ", "")}`}>{p.phone}</a>
+          )}
+          {p.cv && (
+            <a href={p.cv} download>
+              {t.download}
+              <span aria-hidden="true"> ↓</span>
+            </a>
+          )}
+        </div>
+        {p.logistics.length > 0 && (
+          <p className="muted">{p.logistics.join(" · ")}</p>
+        )}
       </section>
       <footer>
         <span>
-          {p.name} · {language === "es" ? translations.es.role : p.role}
+          {p.name} · {p.role}
         </span>
         <div>
           <a href="/portfolio.md">{t.plainText}</a>
@@ -183,7 +265,7 @@ export function PortfolioHome({ p }: { p: PublicHome }) {
       </footer>
       <AboutDialog
         dialogRef={aboutDialogRef}
-        about={language === "en" ? translations.en.about : p.about}
+        about={p.about}
         closeLabel={t.actions.close}
       />
     </main>

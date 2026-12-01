@@ -1,11 +1,21 @@
 import "server-only";
 import raw from "@/data/portfolio.json";
-import { portfolioSchema } from "@/lib/portfolio-schema";
+import translations from "@/data/translations.json";
+import {
+  localize,
+  portfolioSchema,
+  projectOrder,
+} from "@/lib/portfolio-schema";
 
-export const portfolio = portfolioSchema.parse(raw);
-const order = { evals: 0, agent: 1, multimodal: 2 };
+const source = portfolioSchema.parse(raw);
+/** Content per language. Server-only outputs (SEO, Markdown, llms.txt) use English. */
+export const portfolios = {
+  en: localize(source, "en"),
+  es: localize(source, "es"),
+};
+export const portfolio = portfolios.en;
 export const projects = [...portfolio.projects].sort(
-  (a, b) => order[a.category] - order[b.category],
+  (a, b) => projectOrder[a.category] - projectOrder[b.category],
 );
 export const profileLinks = [
   { label: "GitHub", href: portfolio.github },
@@ -16,14 +26,11 @@ export const profileLinks = [
   },
   { label: "LinkedIn", href: portfolio.linkedin },
 ].filter((link): link is { label: string; href: string } => Boolean(link.href));
-export const writeupLabels = {
-  context: "Problem & context",
-  approach: "Implementation",
-  evaluation: "Evaluation & reproducibility",
-  failures: "What did not work",
-  tradeoffs: "Decisions & trade-offs",
-  limitations: "Limitations & next steps",
-} as const;
+export const writeupLabels = translations.en.caseStudy.sections;
+function metricLine(m: (typeof portfolio.metrics)[number]) {
+  const source = m.source ? ` [Source](${m.source})` : "";
+  return `- ${m.value} — ${m.label}. ${m.context}${source}`;
+}
 export function portfolioMarkdown() {
   const p = portfolio;
   return (
@@ -32,23 +39,25 @@ export function portfolioMarkdown() {
       p.positioning,
       p.location,
       ...profileLinks.map((link) => `[${link.label}](${link.href})`),
-      "## Measured results",
-      ...p.metrics.map(
-        (m) => `- ${m.value} ${m.label}. ${m.context} [Source](${m.source})`,
-      ),
+      "## Highlights",
+      ...p.metrics.map(metricLine),
       "## Selected projects",
       ...projects.flatMap((project) => [
         `### ${project.title}${project.active ? " (In development)" : ""}`,
         project.problem,
         `Stack: ${project.stack.join(", ")}.`,
-        ...project.metrics.map(
-          (m) => `- ${m.value} ${m.label}. ${m.context} [Source](${m.source})`,
-        ),
-        `[Live demo](${project.demo}) · [Repository](${project.repo}) · [Write-up](/projects/${project.slug})`,
-        ...Object.entries(writeupLabels).flatMap(([key, label]) => [
-          `#### ${label}`,
-          project.writeup[key as keyof typeof writeupLabels],
-        ]),
+        ...project.metrics.map(metricLine),
+        [
+          project.demo && `[Live demo](${project.demo})`,
+          project.repo && `[Repository](${project.repo})`,
+          `[Case study](/projects/${project.slug})`,
+        ]
+          .filter(Boolean)
+          .join(" · "),
+        ...Object.entries(writeupLabels).flatMap(([key, label]) => {
+          const text = project.writeup[key as keyof typeof writeupLabels];
+          return text ? [`#### ${label}`, text] : [];
+        }),
       ]),
       "## Skills & focus",
       ...p.skills.flatMap((s) => [`### ${s.category}`, s.description]),
@@ -59,6 +68,16 @@ export function portfolioMarkdown() {
         e.period,
         e.summary,
       ]),
+      "## Education",
+      ...p.education.flatMap((e) => [
+        `### ${e.title} · ${e.institution}`,
+        e.period,
+        e.details,
+      ]),
+      "## Certifications",
+      ...p.certifications.map(
+        (c) => `- ${c.issuer} (${c.year}): ${c.items.join(", ")}`,
+      ),
       ...(p.notes.length
         ? [
             "## Writing",
@@ -66,7 +85,9 @@ export function portfolioMarkdown() {
           ]
         : []),
       "## Contact & logistics",
+      p.contactCta,
       p.email,
+      p.phone,
       ...p.logistics,
     ]
       .filter(Boolean)

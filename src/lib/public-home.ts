@@ -1,14 +1,17 @@
 import type { Portfolio } from "./portfolio-schema";
 
+const projectOrder: Record<Portfolio["projects"][number]["category"], number> =
+  { agent: 0, saas: 1, research: 2 };
+
 /** Explicit allowlist: new server-side fields are never serialized by default. */
 export function toPublicHome(p: Portfolio) {
-  const order = { evals: 0, agent: 1, multimodal: 2 };
   return {
     name: p.name,
     role: p.role,
     positioning: p.positioning,
     location: p.location,
     email: p.email,
+    phone: p.phone,
     github: p.github,
     linkedin: p.linkedin,
     cv: p.cv,
@@ -17,10 +20,13 @@ export function toPublicHome(p: Portfolio) {
     skills: p.skills,
     background: p.background,
     experience: p.experience,
+    education: p.education,
+    certifications: p.certifications,
     notes: p.notes,
+    contactCta: p.contactCta,
     logistics: p.logistics,
     projects: [...p.projects]
-      .sort((a, b) => order[a.category] - order[b.category])
+      .sort((a, b) => projectOrder[a.category] - projectOrder[b.category])
       .map(
         ({
           slug,

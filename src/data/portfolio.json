@@ -1,43 +1,601 @@
 {
-  "name": "Benjamin Salazar",
-  "role": "AI Engineer",
-  "positioning": "",
-  "location": null,
-  "email": null,
-  "github": null,
-  "linkedin": null,
-  "about": {
-    "title": "Sobre mí",
-    "introduction": "Aquí irá una presentación personal: quién soy, qué me motiva y qué quiero aportar como AI Engineer.",
-    "sections": [
-      {
-        "title": "Mi trayectoria",
-        "text": "Aquí contaré cómo comenzó mi interés por la tecnología y los principales pasos de mi formación y experiencia."
-      },
-      {
-        "title": "Cómo trabajo",
-        "text": "Aquí describiré mi forma de resolver problemas, colaborar con equipos y convertir ideas en proyectos."
-      },
-      {
-        "title": "Más allá del código",
-        "text": "Aquí compartiré mis intereses, actividades y lo que disfruto aprender fuera del trabajo."
-      }
-    ]
+  "name": "Benjamín Morales Pizarro",
+  "role": {
+    "en": "Full Stack Developer · AI Agents",
+    "es": "Full Stack Developer · Agentes de IA"
   },
-  "cv": null,
+  "positioning": {
+    "en": "I build AI agents that do real work in production — Claude with tool use, on top of Next.js, NestJS and PostgreSQL. Founder of NutriNet and tech lead of an award-winning AI platform for teaching.",
+    "es": "Construyo agentes de IA que hacen trabajo real en producción: Claude con tool use, sobre Next.js, NestJS y PostgreSQL. Fundador de NutriNet y líder técnico de una plataforma de IA para docencia premiada por la UDP."
+  },
+  "location": {
+    "en": "Based in Santiago, Chile.",
+    "es": "Vivo en Santiago, Chile."
+  },
+  "email": "moralespizarrobenjamin763@gmail.com",
+  "phone": "+56 9 5759 7032",
+  "github": "https://github.com/benjamin09111",
+  "linkedin": "https://www.linkedin.com/in/benjamin-morales-pizarro-a63696244/",
+  "about": {
+    "en": {
+      "title": "About me",
+      "introduction": "I'm Benjamín, a Full Stack Developer from Santiago, Chile. I build AI agents that do real work inside real products — from recruiting pipelines to clinical tools for nutritionists — and I care about the whole path: the data model, the interface and the moment a user trusts the result.",
+      "sections": [
+        {
+          "title": "My journey",
+          "text": "I study Computer and Telecommunications Engineering at Universidad Diego Portales and I'm finishing a Master's in Engineering Sciences, with my thesis defense in 2027. Between 2025 and 2026 I spent a semester in Munich on a scholarship exchange at Hochschule München, taking Machine Learning and Lean Startup in international teams. Along the way I went from building websites to putting AI agents in production."
+        },
+        {
+          "title": "How I work",
+          "text": "I start from the problem and the people who live it: NutriNet was validated with clinical nutritionists before it grew features. I like owning features end to end, using AI where it adds value and deterministic code where precision matters, and leading small teams with clear priorities and weekly reviews."
+        },
+        {
+          "title": "Beyond code",
+          "text": "Teaching is part of who I am: I've been a teaching assistant at UDP since 2022 — Programming, Web Development, Data Science and more — and I taught programming to kids at Algorithmics. Explaining something well is the best proof that you really understand it."
+        }
+      ]
+    },
+    "es": {
+      "title": "Sobre mí",
+      "introduction": "Soy Benjamín, Full Stack Developer de Santiago, Chile. Construyo agentes de IA que hacen trabajo real dentro de productos reales —desde procesos de reclutamiento hasta herramientas clínicas para nutricionistas— y me importa todo el recorrido: el modelo de datos, la interfaz y el momento en que el usuario confía en el resultado.",
+      "sections": [
+        {
+          "title": "Mi trayectoria",
+          "text": "Estudio Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales y estoy cerrando el Magíster en Ciencias de la Ingeniería, con defensa de tesis en 2027. Entre 2025 y 2026 viví un semestre en Múnich con una beca de intercambio en la Hochschule München, cursando Machine Learning y Lean Startup en equipos internacionales. En el camino pasé de construir sitios web a poner agentes de IA en producción."
+        },
+        {
+          "title": "Cómo trabajo",
+          "text": "Parto por el problema y por las personas que lo viven: NutriNet se validó con nutricionistas clínicos antes de crecer en funcionalidades. Me gusta hacerme cargo de las features de punta a punta, usar IA donde aporta y código determinista donde la precisión importa, y liderar equipos pequeños con prioridades claras y revisiones semanales."
+        },
+        {
+          "title": "Más allá del código",
+          "text": "Enseñar es parte de quién soy: soy ayudante de cátedra en la UDP desde 2022 —Programación, Desarrollo Web, Data Science y más— y fui instructor de programación para niños en Algorithmics. Explicar algo bien es la mejor prueba de que realmente lo entiendes."
+        }
+      ]
+    }
+  },
+  "cv": "/Benjamin-Morales-Pizarro-CV.pdf",
   "url": null,
-  "description": "",
-  "knowsAbout": [],
-  "metrics": [],
-  "projects": [],
-  "skills": [
-    { "category": "LLM & agents", "description": "" },
-    { "category": "ML", "description": "" },
-    { "category": "Backend & infra", "description": "" },
-    { "category": "Evals & observability", "description": "" }
+  "description": {
+    "en": "Benjamín Morales Pizarro — Full Stack Developer building production AI agents with Claude, Next.js and NestJS. Founder of NutriNet (Jump Chile 2026 semifinalist) and tech lead of Universidad Diego Portales' award-winning AI teaching platform.",
+    "es": "Benjamín Morales Pizarro — Full Stack Developer que construye agentes de IA en producción con Claude, Next.js y NestJS. Fundador de NutriNet (semifinalista de Jump Chile 2026) y líder técnico de la plataforma de IA para docencia premiada por la Universidad Diego Portales."
+  },
+  "knowsAbout": [
+    "AI agents",
+    "Tool use",
+    "Claude (Anthropic)",
+    "Large language models",
+    "Full stack development",
+    "TypeScript",
+    "Next.js",
+    "React",
+    "NestJS",
+    "Node.js",
+    "PostgreSQL",
+    "Supabase",
+    "Firebase",
+    "Google Cloud",
+    "Docker",
+    "Machine learning",
+    "Mixed-integer linear programming",
+    "Ant colony optimization",
+    "TSCH networks"
   ],
-  "background": "",
-  "experience": [],
+  "metrics": [
+    {
+      "value": {
+        "en": "Semifinalist",
+        "es": "Semifinalista"
+      },
+      "label": {
+        "en": "Jump Chile 2026",
+        "es": "Jump Chile 2026"
+      },
+      "context": {
+        "en": "With NutriNet, a SaaS for nutritionists validated with clinical professionals.",
+        "es": "Con NutriNet, un SaaS para nutricionistas validado con profesionales clínicos."
+      }
+    },
+    {
+      "value": {
+        "en": "Winner",
+        "es": "Ganador"
+      },
+      "label": {
+        "en": "UDP AI Use Contest",
+        "es": "Concurso de Uso de IA UDP"
+      },
+      "context": {
+        "en": "$1,000,000 CLP grant to build an AI platform that supports university teaching.",
+        "es": "$1.000.000 CLP para construir una plataforma de IA de apoyo a la docencia universitaria."
+      }
+    },
+    {
+      "value": {
+        "en": "2022 → now",
+        "es": "2022 → hoy"
+      },
+      "label": {
+        "en": "Teaching assistant",
+        "es": "Ayudante de cátedra"
+      },
+      "context": {
+        "en": "Programming, Web Development and Data Science courses at Universidad Diego Portales.",
+        "es": "Cursos de Programación, Desarrollo Web y Data Science en la Universidad Diego Portales."
+      }
+    },
+    {
+      "value": {
+        "en": "Munich",
+        "es": "Múnich"
+      },
+      "label": {
+        "en": "Scholarship exchange",
+        "es": "Intercambio con beca"
+      },
+      "context": {
+        "en": "Hochschule München, 2025–2026: Machine Learning and Lean Startup in international teams.",
+        "es": "Hochschule München, 2025–2026: Machine Learning y Lean Startup en equipos internacionales."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "slug": "nutrinet",
+      "category": "saas",
+      "title": {
+        "en": "NutriNet — clinical SaaS for nutritionists",
+        "es": "NutriNet — SaaS clínico para nutricionistas"
+      },
+      "problem": {
+        "en": "NutriNet automates the repetitive clinical work of a nutrition practice — anthropometry, energy expenditure (BMR/TEE) and diet guidelines based on Chile's INTA 2018 tables — and adds AI agents that draft meal plans, assess patients and suggest recipes that respect allergies and intolerances.",
+        "es": "NutriNet automatiza el trabajo clínico repetitivo de una consulta nutricional —antropometría, gasto energético (TMB/GET) y pautas basadas en la Tabla INTA 2018— y suma agentes de IA que generan planes alimentarios, evalúan pacientes y sugieren recetas respetando alergias e intolerancias."
+      },
+      "stack": [
+        "Next.js",
+        "Supabase (PostgreSQL)",
+        "Claude via OpenRouter",
+        "Vercel"
+      ],
+      "metrics": [
+        {
+          "value": {
+            "en": "Semifinalist",
+            "es": "Semifinalista"
+          },
+          "label": {
+            "en": "Jump Chile 2026",
+            "es": "Jump Chile 2026"
+          },
+          "context": {
+            "en": "Selected in Chile's university entrepreneurship competition.",
+            "es": "Seleccionado en la competencia de emprendimiento universitario de Chile."
+          }
+        },
+        {
+          "value": {
+            "en": "3",
+            "es": "3"
+          },
+          "label": {
+            "en": "Multidisciplinary team",
+            "es": "Equipo multidisciplinario"
+          },
+          "context": {
+            "en": "I lead product, user validation and development with partners in nutrition and marketing.",
+            "es": "Lidero producto, validación con usuarios y desarrollo en un equipo con perfiles de nutrición y publicidad."
+          }
+        },
+        {
+          "value": {
+            "en": "Law 19.628",
+            "es": "Ley 19.628"
+          },
+          "label": {
+            "en": "Encrypted clinical records",
+            "es": "Fichas clínicas cifradas"
+          },
+          "context": {
+            "en": "Patient files are encrypted in line with Chile's personal data protection law.",
+            "es": "Las fichas de pacientes se cifran de acuerdo con la ley chilena de protección de datos personales."
+          }
+        }
+      ],
+      "demo": "https://nutrinet.cl",
+      "active": true,
+      "writeup": {
+        "context": {
+          "en": "A nutrition consultation involves a lot of structured, repetitive work: body measurements, energy requirement formulas, guidelines from reference tables and a personalised meal plan that has to be written, delivered and followed up. NutriNet is a SaaS that turns that workflow into a single platform, so nutritionists spend their time on the patient instead of on spreadsheets and documents.",
+          "es": "Una consulta nutricional implica mucho trabajo estructurado y repetitivo: mediciones corporales, fórmulas de requerimiento energético, pautas de tablas de referencia y un plan alimentario personalizado que hay que redactar, entregar y monitorear. NutriNet es un SaaS que reúne ese flujo en una sola plataforma, para que el nutricionista dedique su tiempo al paciente y no a planillas y documentos."
+        },
+        "approach": {
+          "en": "I built the platform with Next.js on Vercel and Supabase (PostgreSQL). Clinical modules automate anthropometry, basal and total energy expenditure (BMR/TEE) and diet guidelines based on the INTA 2018 tables. On top of that, AI agents powered by Claude through OpenRouter draft meal plans, help evaluate patients and suggest recipes that respect each patient's allergies and intolerances. The product also covers continuous follow-up of the nutritional process, encrypted clinical records, PDF deliverables for patients and a freemium subscription model.",
+          "es": "Construí la plataforma con Next.js sobre Vercel y Supabase (PostgreSQL). Los módulos clínicos automatizan la antropometría, el gasto energético basal y total (TMB/GET) y las pautas nutricionales basadas en la Tabla INTA 2018. Sobre eso, agentes de IA con Claude vía OpenRouter generan planes alimentarios, apoyan la evaluación de pacientes y sugieren recetas que respetan las alergias e intolerancias de cada paciente. El producto también cubre el seguimiento continuo del proceso nutricional, fichas clínicas cifradas, entregables en PDF para pacientes y un modelo de suscripción freemium."
+        },
+        "evaluation": {
+          "en": "The product was validated with practising clinical nutritionists while it was being built, and NutriNet was selected as a semifinalist of Jump Chile 2026. I lead a team of three people across nutrition, marketing and development, coordinating product decisions, user validation and engineering.",
+          "es": "El producto se validó con nutricionistas clínicos en ejercicio durante su construcción, y NutriNet fue seleccionado como semifinalista de Jump Chile 2026. Lidero un equipo de tres personas entre nutrición, publicidad y desarrollo, coordinando decisiones de producto, validación con usuarios e ingeniería."
+        },
+        "tradeoffs": {
+          "en": "Supabase and Vercel let a small team ship a secure, production-grade product quickly without running its own infrastructure. Routing Claude through OpenRouter keeps the model layer swappable. Clinical calculations stay deterministic and traceable, while the agents handle the drafting work that the nutritionist then reviews.",
+          "es": "Supabase y Vercel permiten a un equipo pequeño lanzar rápido un producto seguro y listo para producción, sin administrar infraestructura propia. Usar Claude a través de OpenRouter mantiene intercambiable la capa de modelos. Los cálculos clínicos son deterministas y trazables, mientras que los agentes se encargan de los borradores que luego revisa el nutricionista."
+        }
+      }
+    },
+    {
+      "slug": "udp-ai-teaching-platform",
+      "category": "agent",
+      "title": {
+        "en": "AI platform for university teaching",
+        "es": "Plataforma de IA para la docencia universitaria"
+      },
+      "problem": {
+        "en": "Winner of Universidad Diego Portales' AI Use Contest. A platform that helps faculty automate rubric creation, assignment review, dynamic class activities and attendance tracking, integrated with the Excel workflows they already use.",
+        "es": "Ganadora del Concurso de Uso de IA de la Universidad Diego Portales. Una plataforma que ayuda a los docentes a automatizar la creación de rúbricas, la revisión de tareas, las actividades dinámicas en clase y el control de asistencia, integrada con los flujos en Excel que ya usan."
+      },
+      "stack": [
+        "Next.js",
+        "Supabase",
+        "Claude"
+      ],
+      "metrics": [
+        {
+          "value": {
+            "en": "$1M CLP",
+            "es": "$1M CLP"
+          },
+          "label": {
+            "en": "Contest grant",
+            "es": "Fondo del concurso"
+          },
+          "context": {
+            "en": "Awarded by UDP's AI Use Contest to build the platform.",
+            "es": "Otorgado por el Concurso de Uso de IA de la UDP para construir la plataforma."
+          }
+        },
+        {
+          "value": {
+            "en": "2",
+            "es": "2"
+          },
+          "label": {
+            "en": "Developers I lead",
+            "es": "Desarrolladores que lidero"
+          },
+          "context": {
+            "en": "As tech lead I define the architecture, set priorities and run weekly reviews.",
+            "es": "Como líder técnico defino la arquitectura, las prioridades y las revisiones semanales."
+          }
+        }
+      ],
+      "active": true,
+      "writeup": {
+        "context": {
+          "en": "Faculty spend a large share of their time on tasks around the class rather than in it: writing rubrics, reviewing assignments, preparing activities and taking attendance. The proposal won Universidad Diego Portales' AI Use Contest and received $1,000,000 CLP to become a real platform for teachers.",
+          "es": "Los docentes dedican gran parte de su tiempo a tareas alrededor de la clase más que a la clase misma: escribir rúbricas, revisar tareas, preparar actividades y pasar asistencia. La propuesta ganó el Concurso de Uso de IA de la Universidad Diego Portales y recibió $1.000.000 CLP para convertirse en una plataforma real para profesores."
+        },
+        "approach": {
+          "en": "The platform is built with Next.js, Supabase and Claude. It automates the creation of rubrics, supports the review of assignments, generates dynamic activities for class, tracks attendance and integrates with Excel so teachers can keep working with their existing files. As tech lead I own the architecture and coordinate a team of two developers.",
+          "es": "La plataforma está construida con Next.js, Supabase y Claude. Automatiza la creación de rúbricas, apoya la revisión de tareas, genera actividades dinámicas para la clase, controla la asistencia y se integra con Excel para que los docentes sigan trabajando con sus archivos. Como líder técnico soy responsable de la arquitectura y coordino a un equipo de dos desarrolladores."
+        },
+        "evaluation": {
+          "en": "The project was selected by the university's AI Use Contest jury. Development runs on weekly review cycles where I set priorities with the team and check progress against what teachers actually need.",
+          "es": "El proyecto fue seleccionado por el jurado del Concurso de Uso de IA de la universidad. El desarrollo avanza en ciclos de revisión semanal, donde defino prioridades con el equipo y contrasto el avance con lo que los docentes realmente necesitan."
+        }
+      }
+    },
+    {
+      "slug": "tsch-edf-routing",
+      "category": "research",
+      "title": {
+        "en": "Ant-colony-refined routing for real-time TSCH networks",
+        "es": "Enrutamiento refinado por colonia de hormigas para redes TSCH de tiempo real"
+      },
+      "problem": {
+        "en": "Master's thesis: improving Earliest-Deadline-First (EDF) schedulability in TSCH industrial wireless networks by computing minimal-overlap routes with MILP and refining them with ant colony optimization.",
+        "es": "Tesis de magíster: mejorar la planificabilidad EDF (Earliest Deadline First) en redes inalámbricas industriales TSCH, calculando rutas de mínimo solapamiento con MILP y refinándolas con optimización por colonia de hormigas."
+      },
+      "stack": [
+        "MATLAB",
+        "MILP",
+        "Ant Colony Optimization",
+        "K-Shortest Paths"
+      ],
+      "metrics": [
+        {
+          "value": {
+            "en": "SoftwareX",
+            "es": "SoftwareX"
+          },
+          "label": {
+            "en": "Article in preparation",
+            "es": "Artículo en preparación"
+          },
+          "context": {
+            "en": "Elsevier journal focused on research software.",
+            "es": "Revista de Elsevier enfocada en software de investigación."
+          }
+        },
+        {
+          "value": {
+            "en": "2027",
+            "es": "2027"
+          },
+          "label": {
+            "en": "Thesis defense",
+            "es": "Defensa de tesis"
+          },
+          "context": {
+            "en": "Advised by Diego Dujovne (UDP) and Miguel Gutiérrez (UC).",
+            "es": "Profesores guía: Diego Dujovne (UDP) y Miguel Gutiérrez (UC)."
+          }
+        }
+      ],
+      "active": true,
+      "writeup": {
+        "context": {
+          "en": "TSCH (Time-Slotted Channel Hopping) networks carry real-time traffic in industrial IoT, where every flow must meet its deadline. When routes share links, flows compete for the same time slots and the network becomes harder to schedule. My thesis, \"Improving EDF Schedulability in TSCH Networks with Ant-Colony-Refined Minimal-Overlap Routing\", studies how routing decisions can make Earliest-Deadline-First scheduling succeed more often.",
+          "es": "Las redes TSCH (Time-Slotted Channel Hopping) transportan tráfico de tiempo real en el IoT industrial, donde cada flujo debe cumplir su plazo. Cuando las rutas comparten enlaces, los flujos compiten por los mismos slots de tiempo y la red se vuelve más difícil de planificar. Mi tesis, \"Improving EDF Schedulability in TSCH Networks with Ant-Colony-Refined Minimal-Overlap Routing\", estudia cómo las decisiones de enrutamiento pueden hacer que la planificación Earliest Deadline First tenga éxito con más frecuencia."
+        },
+        "approach": {
+          "en": "Candidate paths are generated with K-Shortest Paths, a mixed-integer linear programming (MILP) model selects routes that minimise overlap between flows, and an ant colony metaheuristic refines that solution. Everything is implemented and evaluated in MATLAB.",
+          "es": "Las rutas candidatas se generan con K-Shortest Paths, un modelo de programación lineal entera mixta (MILP) selecciona las rutas que minimizan el solapamiento entre flujos y una metaheurística de colonia de hormigas refina esa solución. Todo está implementado y evaluado en MATLAB."
+        },
+        "evaluation": {
+          "en": "The work is supervised by Diego Dujovne (Universidad Diego Portales) and Miguel Gutiérrez (Pontificia Universidad Católica de Chile). The defense is planned for 2027, and an article describing the software is in preparation for SoftwareX (Elsevier).",
+          "es": "El trabajo es guiado por Diego Dujovne (Universidad Diego Portales) y Miguel Gutiérrez (Pontificia Universidad Católica de Chile). La defensa está planificada para 2027 y se prepara un artículo que describe el software para SoftwareX (Elsevier)."
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "category": {
+        "en": "AI & agents",
+        "es": "IA y agentes"
+      },
+      "description": {
+        "en": "Claude (Anthropic) with tool use, multi-step agent orchestration, OpenRouter, LLM-powered document analysis and evaluation, Machine Learning with Python.",
+        "es": "Claude (Anthropic) con tool use, orquestación de agentes de múltiples pasos, OpenRouter, análisis y evaluación de documentos con LLMs, Machine Learning con Python."
+      }
+    },
+    {
+      "category": {
+        "en": "Frontend",
+        "es": "Frontend"
+      },
+      "description": {
+        "en": "TypeScript, JavaScript, React and Next.js — from product interfaces to chatbots embedded in operational platforms.",
+        "es": "TypeScript, JavaScript, React y Next.js: desde interfaces de producto hasta chatbots integrados en plataformas operativas."
+      }
+    },
+    {
+      "category": {
+        "en": "Backend & data",
+        "es": "Backend y datos"
+      },
+      "description": {
+        "en": "NestJS, Node.js, Laravel (PHP) and REST APIs over PostgreSQL (Supabase), SQL databases and Firebase.",
+        "es": "NestJS, Node.js, Laravel (PHP) y APIs REST sobre PostgreSQL (Supabase), bases de datos SQL y Firebase."
+      }
+    },
+    {
+      "category": {
+        "en": "Cloud & DevOps",
+        "es": "Cloud y DevOps"
+      },
+      "description": {
+        "en": "Google Cloud, Vercel, Docker and Linux. Certified in Google Cloud infrastructure and IBM Docker Essentials.",
+        "es": "Google Cloud, Vercel, Docker y Linux. Certificado en infraestructura de Google Cloud y en Docker Essentials de IBM."
+      }
+    },
+    {
+      "category": {
+        "en": "Optimization & research",
+        "es": "Optimización e investigación"
+      },
+      "description": {
+        "en": "MILP, ant colony metaheuristics and K-Shortest Paths, implemented in MATLAB and Python.",
+        "es": "MILP, metaheurísticas de colonia de hormigas y K-Shortest Paths, implementados en MATLAB y Python."
+      }
+    },
+    {
+      "category": {
+        "en": "Leadership & teaching",
+        "es": "Liderazgo y docencia"
+      },
+      "description": {
+        "en": "Tech lead of small teams, Scrum and Agile practices, and university teaching assistant since 2022.",
+        "es": "Líder técnico de equipos pequeños, prácticas Scrum y Agile, y ayudante de cátedra universitario desde 2022."
+      }
+    }
+  ],
+  "background": {
+    "en": "Since 2023 I've shipped web products for companies and clients. Since 2026 my focus is agentic development: AI agents with tool use that automate real, multi-step workflows.",
+    "es": "Desde 2023 desarrollo productos web para empresas y clientes. Desde 2026 me enfoco en el desarrollo agéntico: agentes de IA con tool use que automatizan flujos de trabajo reales de múltiples etapas."
+  },
+  "experience": [
+    {
+      "company": "TRC",
+      "role": {
+        "en": "Full Stack Developer — Agentic Development",
+        "es": "Full Stack Developer — Desarrollo Agéntico"
+      },
+      "period": {
+        "en": "Mar 2026 – Dec 2026 · Santiago",
+        "es": "Mar 2026 – Dic 2026 · Santiago"
+      },
+      "summary": {
+        "en": "Designed AI agents with Claude (Anthropic) and tool use that automate recruiting: CV and document analysis, generation of technical tests and quizzes, and candidate evaluation. Built the specialised tools that connect the agents to the platform and orchestrate multi-stage selection processes, reducing the team's manual workload. Delivered end-to-end workflows with Next.js and NestJS over SQL and Firebase, deployed on Google Cloud.",
+        "es": "Diseñé agentes de IA con Claude (Anthropic) y tool use que automatizan el reclutamiento: análisis de CVs y documentos, generación de pruebas técnicas y quizzes, y evaluación de candidatos. Construí las tools especializadas que conectan los agentes con la plataforma y orquestan procesos de selección de múltiples etapas, reduciendo la carga manual del equipo. Entregué flujos end-to-end con Next.js y NestJS sobre SQL y Firebase, desplegados en Google Cloud."
+      }
+    },
+    {
+      "company": "Freelance",
+      "role": {
+        "en": "Web Developer",
+        "es": "Desarrollador Web"
+      },
+      "period": {
+        "en": "2025",
+        "es": "2025"
+      },
+      "summary": {
+        "en": "Designed, built and launched a complete e-commerce site for a client with React and Next.js, from the first design to production.",
+        "es": "Diseñé, construí y lancé un sitio e-commerce completo para un cliente con React y Next.js, desde el primer diseño hasta producción."
+      }
+    },
+    {
+      "company": "TRC",
+      "role": {
+        "en": "Frontend Developer",
+        "es": "Frontend Developer"
+      },
+      "period": {
+        "en": "2024 · 6 months",
+        "es": "2024 · 6 meses"
+      },
+      "summary": {
+        "en": "Built React interfaces and chatbots for the platform's customer support and operations, and provided technology support to a children's education programme, managing the teacher's digital tools and resources.",
+        "es": "Desarrollé interfaces en React y chatbots para la atención y operación de la plataforma, y brindé soporte tecnológico a un programa educativo infantil, gestionando las herramientas y recursos digitales del docente."
+      }
+    },
+    {
+      "company": "Mi Manual del Bebé",
+      "role": {
+        "en": "Full Stack Developer Intern",
+        "es": "Práctica profesional — Full Stack Developer"
+      },
+      "period": {
+        "en": "2023",
+        "es": "2023"
+      },
+      "summary": {
+        "en": "Built the company website with React and Next.js, taking part in the whole cycle: requirements, development and deployment.",
+        "es": "Desarrollé el sitio web de la empresa con React y Next.js, participando en todo el ciclo: requerimientos, desarrollo y despliegue."
+      }
+    },
+    {
+      "company": "Universidad Diego Portales",
+      "role": {
+        "en": "Teaching Assistant",
+        "es": "Ayudante de cátedra"
+      },
+      "period": {
+        "en": "2022 – Present",
+        "es": "2022 – Presente"
+      },
+      "summary": {
+        "en": "Teaching assistant for Programming, Web Development, Data Science, TICS II and Organizational Management. Also taught programming to children as an instructor at Algorithmics.",
+        "es": "Ayudante de Programación, Desarrollo Web, Data Science, TICS II y Gestión Organizacional. También fui instructor de programación infantil en Algorithmics."
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Diego Portales",
+      "title": {
+        "en": "Computer and Telecommunications Engineering",
+        "es": "Ingeniería Civil en Informática y Telecomunicaciones"
+      },
+      "period": {
+        "en": "2021 – Present · Santiago",
+        "es": "2021 – Presente · Santiago"
+      },
+      "details": {
+        "en": "Master's in Engineering Sciences as my degree pathway: coursework completed, thesis defense in 2027.",
+        "es": "Magíster en Ciencias de la Ingeniería como vía de titulación: cursos finalizados, defensa de tesis en 2027."
+      }
+    },
+    {
+      "institution": "Hochschule München University of Applied Sciences",
+      "title": {
+        "en": "Academic exchange with scholarship",
+        "es": "Intercambio académico con beca"
+      },
+      "period": {
+        "en": "Sep 2025 – Feb 2026 · Munich, Germany",
+        "es": "Sep 2025 – Feb 2026 · Múnich, Alemania"
+      },
+      "details": {
+        "en": "Machine Learning and Lean Startup courses in international teams, taught entirely in English.",
+        "es": "Cursos de Machine Learning y Lean Startup en equipos internacionales, íntegramente en inglés."
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "issuer": "Google Cloud",
+      "year": "2025",
+      "items": {
+        "en": [
+          "Core Infrastructure",
+          "Essential Infrastructure: Foundation"
+        ],
+        "es": [
+          "Core Infrastructure",
+          "Essential Infrastructure: Foundation"
+        ]
+      }
+    },
+    {
+      "issuer": "IBM",
+      "year": "2026",
+      "items": {
+        "en": [
+          "Docker Essentials",
+          "SQL and Relational Databases",
+          "Machine Learning with Python",
+          "Cloud Computing"
+        ],
+        "es": [
+          "Docker Essentials",
+          "SQL and Relational Databases",
+          "Machine Learning with Python",
+          "Cloud Computing"
+        ]
+      }
+    },
+    {
+      "issuer": "Santander Open Academy",
+      "year": "2025",
+      "items": {
+        "en": [
+          "Project Management and Agile Methodologies"
+        ],
+        "es": [
+          "Gestión de Proyectos y Metodologías Agile"
+        ]
+      }
+    },
+    {
+      "issuer": "IELTS",
+      "year": "2025",
+      "items": {
+        "en": [
+          "English — B2"
+        ],
+        "es": [
+          "Inglés — B2"
+        ]
+      }
+    }
+  ],
   "notes": [],
-  "logistics": []
+  "contactCta": {
+    "en": "Hiring for a full stack or AI agent role, or building a product with LLMs? I'd like to hear about it — write to me and let's talk.",
+    "es": "¿Buscas a alguien para un rol full stack o de agentes de IA, o estás construyendo un producto con LLMs? Me encantaría saberlo: escríbeme y conversemos."
+  },
+  "logistics": {
+    "en": [
+      "Santiago, Chile (UTC−3)",
+      "Open to full stack and AI agent roles — remote or hybrid",
+      "Spanish (native) · English B2 (IELTS, 2025)"
+    ],
+    "es": [
+      "Santiago, Chile (UTC−3)",
+      "Abierto a roles full stack y de agentes de IA — remoto o híbrido",
+      "Español (nativo) · Inglés B2 (IELTS, 2025)"
+    ]
+  }
 }

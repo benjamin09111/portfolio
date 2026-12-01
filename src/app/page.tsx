@@ -1,5 +1,5 @@
 import { toPublicHome } from "@/lib/public-home";
-import { portfolio as p } from "@/lib/portfolio";
+import { portfolio as p, portfolios } from "@/lib/portfolio";
 import type { Metadata } from "next";
 import { PortfolioHome } from "@/components/portfolio-home";
 export const metadata: Metadata = {
@@ -14,7 +14,12 @@ export default function HomePage() {
     description: p.description,
     ...(p.url ? { url: p.url } : {}),
     ...(p.email ? { email: p.email } : {}),
+    ...(p.phone ? { telephone: p.phone } : {}),
     knowsAbout: p.knowsAbout,
+    alumniOf: p.education.map((item) => ({
+      "@type": "CollegeOrUniversity",
+      name: item.institution,
+    })),
     sameAs: [p.github, p.linkedin].filter(Boolean),
   };
   return (
@@ -25,7 +30,12 @@ export default function HomePage() {
           __html: JSON.stringify(person).replace(/</g, "\\u003c"),
         }}
       />
-      <PortfolioHome p={toPublicHome(p)} />
+      <PortfolioHome
+        content={{
+          en: toPublicHome(portfolios.en),
+          es: toPublicHome(portfolios.es),
+        }}
+      />
     </>
   );
 }

@@ -160,17 +160,17 @@ export function PortfolioNavbar({
           <a href="#experience" onClick={closeMenu}>
             {t.experience}
           </a>
+          <a href="#education" onClick={closeMenu}>
+            {t.education}
+          </a>
           <a href="#contact" onClick={closeMenu}>
             {t.contact}
           </a>
-          <a
-            className="cv-download"
-            href={cv ?? "/cv.pdf"}
-            download
-            onClick={closeMenu}
-          >
-            {t.download} <span aria-hidden="true">↓</span>
-          </a>
+          {cv && (
+            <a className="cv-download" href={cv} download onClick={closeMenu}>
+              {t.download} <span aria-hidden="true">↓</span>
+            </a>
+          )}
         </div>
 
         {(linkedin || github) && (
